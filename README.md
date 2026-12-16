@@ -1,7 +1,8 @@
 # Customer Churn Prediction System
 
 ## Live Demo
-[![Streamlit App](healthcarediseaseriskprediction-bsupmkvjax7qxhlntblkdr.streamlit.app https://share.google/8qorHHpY64hnITBu6)
+
+**Live Dashboard:** .[healthcare disease risk prediction](https://share.google/8qorHHpY64hnITBu6)
 
 ## Project Overview
 This project predicts whether a customer is likely to churn using Machine Learning.
